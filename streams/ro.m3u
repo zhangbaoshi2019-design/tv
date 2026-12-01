@@ -230,3 +230,5 @@ http://sultanios.alwaysdata.net/vavo.php?ID=2762629881
 http://sultanios.alwaysdata.net/vavo.php?ID=3381201599
 #EXTINF:-1 tvg-id="FoodNetwork.ro@SD",Food Network (576i)
 https://rundle.tv/proxy5.php?src=https://cronos.mangora1.cfd/travil/usergenjc20r4rnd.m3u8
+#EXTINF:-1 tvg-id="RomanTV.ro@SD",Roman TV
+https://twitch.n4ri.xyz/romantv__/index.m3u8
