@@ -1409,3 +1409,5 @@ http://181.78.197.59:8000/play/a07s/index.m3u8
 https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIzMjkiLCJjaGFpbiI6InIyIiwidHMiOjE3OTU1Mzc2NjY0OTZ9
 #EXTINF:-1 tvg-id="RAVEspanol.us@SD",RAV Espanol (720p)
 https://stream.weathernationtv.com/RAVESPFreeCast_kejgeuue3876UZE/RAVESPFreeCast.m3u8
+#EXTINF:-1 tvg-id="ABCNewsLive2.us@SD",ABC News Live 2
+https://abcnews-livestreams.akamaized.net/out/v1/d2152c41f0834ad585e5157619b5887b/abcn-live-02-cmaf-manifest/abcn-live-02-index.m3u8
