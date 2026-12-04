@@ -212,3 +212,5 @@ http://181.119.97.124:8080/play/retroplus_3/index.m3u8
 http://181.119.97.124:8080/play/a00n/index.m3u8
 #EXTINF:-1 tvg-id="RetroPlus.cl@SD",Retro Plus (1080p)
 http://181.119.97.124:8080/play/a00t/index.m3u8
+#EXTINF:-1 tvg-id="TVChile.cl@SD",TV Chile (1080p)
+https://cdnbarinas.tvzamora.com/tvchile/index.m3u8

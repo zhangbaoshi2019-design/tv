@@ -562,3 +562,9 @@ https://cdn78-at.azotosolutions.com/cdnedge39/Canale3/master.m3u8
 https://cdn78-at.azotosolutions.com/cdnedge39/Canale1/master.m3u8
 #EXTINF:-1 tvg-id="GaliciaTVAmerica.es@SD",Galicia TV America (480p)
 http://200.59.191.177:8000/play/a0p7/index.m3u8
+#EXTINF:-1 tvg-id="Antena3Internacional.es@SD",Antena 3 Internacional (480p)
+http://200.115.96.61:9090/play/a0ie/index.m3u8
+#EXTINF:-1 tvg-id="Antena3Internacional.es@SD",Antena 3 Internacional (1080p)
+http://138.59.177.78:9999/play/a08q/index.m3u8
+#EXTINF:-1 tvg-id="Antena3Internacional.es@SD",Antena 3 Internacional (576i)
+http://181.78.16.156:18000/play/a0db

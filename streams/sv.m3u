@@ -70,3 +70,5 @@ http://201.247.102.189/tmp_hls/stream/index.m3u8
 https://rpn3.bozztv.com/schurch1/livecdn69/live/playlist.m3u8
 #EXTINF:-1 tvg-id="MegavisionCanal19.sv@SD",Megavision Canal 19 (720p)
 http://45.167.1.138:8000/play/a02b
+#EXTINF:-1 tvg-id="TLPlusSantaAna.sv@HD",TL+ Santa Ana (720p)
+https://cdn.40mediagroup.com/live/c7eds/TLMasSV_SantaAna/SA_LIVE_hls_enc/mono.ts.m3u8
