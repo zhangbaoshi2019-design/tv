@@ -498,3 +498,5 @@ http://hls127.freeott.top:8080/TRT_BELGESEL_TR/video.m3u8
 http://176.65.153.26:6004/play/a02s/index.m3u8
 #EXTINF:-1 tvg-id="TV42.tr@SD",TV 42 (1080p)
 https://canliyayin.tv42.com.tr/memfs/0c8c4bc7-550a-4239-8e3d-6f4d768391bb.m3u8
+#EXTINF:-1 tvg-id="AgroTV.tr@SD",Agro TV (1080p)
+https://agro.fatihdemirsoy.com:8181/memfs/master.m3u8
