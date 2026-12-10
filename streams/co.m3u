@@ -203,3 +203,7 @@ http://186.33.57.100:8000/play/a227/index.m3u8
 http://186.33.57.100:8000/play/a2ns/index.m3u8
 #EXTINF:-1 tvg-id="CaracolTV.co@SD",Caracol TV (576p)
 http://186.33.57.100:8000/play/a2nr/index.m3u8
+#EXTINF:-1 tvg-id="TVIpiales.co@SD",TV Ipiales (720p)
+https://server.asilivehd.com/live/tvipiale.m3u8
+#EXTINF:-1 tvg-id="Radionica.co@SD",Radionica (720p)
+https://streaming.rtvc.gov.co/TV_Radionica_live/live-750/playlist.m3u8

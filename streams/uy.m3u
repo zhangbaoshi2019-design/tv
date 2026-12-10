@@ -3,3 +3,5 @@
 https://livedelta.cdn.antel.net.uy/out/u/url_canalu.m3u8
 #EXTINF:-1 tvg-id="VIVOTV.uy@SD",VIVO TV (1080p)
 https://stream.vivotv.uy/hls/stream.m3u8
+#EXTINF:-1 tvg-id="VTVPlus.uy@SD",VTV Plus (1080p)
+http://186.33.57.100:8000/play/a1st/index.m3u8
