@@ -1520,3 +1520,7 @@ https://adultswim-vodlive.cdn.turner.com/live/black-jesus/stream.m3u8
 https://ca1.buximedia.com/coa/alkalema/index.m3u8
 #EXTINF:-1 tvg-id="TLCArabia.us@SD",TLC Arabia
 http://edge01.cdn.omxx.net/live/ar/ae/osn/tlc/index.m3u8
+#EXTINF:-1 tvg-id="History2LatinAmerica.us@Brazil",History 2 Latin America Brazil (720p)
+https://cdn-6.nxplay.com.br/HISTORY_2/index.m3u8
+#EXTINF:-1 tvg-id="DreamWorksChannelLatinAmerica.us@Brazil",DreamWorks Channel Latin America Brazil (720p)
+https://cdn-6.nxplay.com.br/DREAMWORKS/index.m3u8

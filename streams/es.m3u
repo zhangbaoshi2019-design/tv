@@ -568,3 +568,7 @@ http://200.115.96.61:9090/play/a0ie/index.m3u8
 http://138.59.177.78:9999/play/a08q/index.m3u8
 #EXTINF:-1 tvg-id="Antena3Internacional.es@SD",Antena 3 Internacional (576i)
 http://181.78.16.156:18000/play/a0db
+#EXTINF:-1 tvg-id="AtreseriesInternacional.es@SD",Atreseries Internacional (1080i)
+http://45.5.117.57:8999/play/a0gk/index.m3u8
+#EXTINF:-1 tvg-id="AtreseriesInternacional.es@SD",Atreseries Internacional (576i)
+http://200.115.120.1:8000/play/ca0101/index.m3u8

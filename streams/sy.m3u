@@ -23,3 +23,5 @@ https://svs.itworkscdn.net/syriatvlive/syriatv.smil/playlist_dvr.m3u8
 https://stream.badinan.xyz/welat/tv/playlist.m3u8
 #EXTINF:-1 tvg-id="AlikhbariaSyria.sy@SD",Alikhbaria Syria (1080p)
 http://185.9.2.18/chid_423/index.m3u8
+#EXTINF:-1 tvg-id="SyrianNewsChannel.sy@SD",Syrian News Channel
+http://edge01.cdn.omxx.net/live/ar/sy/xx/syria_news/index.m3u8
