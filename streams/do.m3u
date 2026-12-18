@@ -504,3 +504,7 @@ https://stream1.28tv.online/TeleNewsCanal40/index.m3u8
 https://cdn.streamrd.cloud/watch/villa-altagracia-tv.m3u8
 #EXTINF:-1 tvg-id="CDN.do@HD",CDN HD (1080p)
 https://cdn4.wind.do/streams/cdn37/cdn37_master.m3u8
+#EXTINF:-1 tvg-id="RNN.do@DOS",RNN DOS (1080p)
+https://live.obitv.com.do/canal67.m3u8
+#EXTINF:-1 tvg-id="MontonesTV.do@HD",Montones TV (720p)
+https://183.giatvcdn.com/ssh101/ssh101/montonestvrd/chunks.m3u8
