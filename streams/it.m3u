@@ -637,3 +637,11 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mediaset_extra/live.livx/playli
 https://cdn78-at.azotosolutions.com/cdnedge39/Canale4/master.m3u8
 #EXTINF:-1 tvg-id="NauticalChannel.it@SD",Nautical Channel (576p)
 https://cdn78-at.azotosolutions.com/cdnedge39/Canale2/master.m3u8
+#EXTINF:-1 tvg-id="SkySportUno.it@SD",Sky Sport Uno (1080p)
+http://edge01.cdn.omxx.net/live/it/it/unit/sky-sport-uno/index.m3u8
+#EXTINF:-1 tvg-id="SkySportTennis.it@SD",Sky Sport Tennis (1080p)
+http://edge01.cdn.omxx.net/live/it/it/unit/sky-sport-tennis/index.m3u8
+#EXTINF:-1 tvg-id="SkySportTennis.it@SD",Sky Sport Tennis (1080p)
+http://edge01.cdn.omxx.net/live/it/it/unit/sky-sport-nba/index.m3u8
+#EXTINF:-1 tvg-id="SkyPrimafila18.it@SD",Sky Primafila 18 (1080p)
+http://edge01.cdn.omxx.net/live/it/it/unit/sky-primafila-18/index.m3u8
