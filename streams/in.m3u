@@ -2135,3 +2135,7 @@ https://stream.ottlive.co.in/lokmatbharat/index.m3u8
 https://stream.ottlive.co.in/taratv/index.m3u8
 #EXTINF:-1 tvg-id="HMTV.in@SD",HMTV (576p)
 https://stream.ottlive.co.in/hmtv/index.m3u8
+#EXTINF:-1 tvg-id="DiscoveryChannel.in@HD",Discovery Channel HD
+http://45.251.32.131:8096/DISCOVERY_HD/index.m3u8
+#EXTINF:-1 tvg-id="DiscoveryChannel.in@SD",Discovery Channel
+http://45.251.32.131:8096/DISCOVERY_CHANNEL/index.m3u8
