@@ -1289,12 +1289,6 @@ https://xyktmobile00.s.gy/PPV914_GALAVISION
 https://xyktmobile00.s.gy/PPV913_DREAMWO
 #EXTINF:-1 tvg-id="News12PlusLongIsland.us@HD",News12+ Long Island (1080p)
 https://mdc4.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12LH_WEST_A1/index_new.m3u8
-#EXTINF:-1 tvg-id="MiMusicaSalsa.us@SD",Mi Musica Salsa (1080p)
-http://181.78.12.119:16123/play/ch55/index.m3u8
-#EXTINF:-1 tvg-id="MiMusicaRomantica.us@SD",Mi Musica Romantica (1080p)
-http://181.78.12.119:16123/play/ch54/index.m3u8
-#EXTINF:-1 tvg-id="MiMusicaReggaeton.us@SD",Mi Musica Reggaeton (1080p)
-http://181.78.12.119:16123/play/ch53/index.m3u8
 #EXTINF:-1 tvg-id="EWTN.us@SpainLatinAmerica",EWTN Spain & Latin America (480p)
 http://45.167.1.138:8000/play/a01m
 #EXTINF:-1 tvg-id="UniversalCinema.us@SD",Universal Cinema (1080p)
@@ -1570,3 +1564,39 @@ http://edge02.cdn.omxx.net/live/en/us/unit/acc_network/index.m3u8
 http://23.237.104.27:8080/USA_NICKELODEON/index.m3u8
 #EXTINF:-1 tvg-id="ABC.us@East",ABC (720p)
 http://23.237.104.27:8080/USA_ABC/index.m3u8
+#EXTINF:-1 tvg-id="GameShowNetwork.us@East",Game Show Network (1080p)
+http://edge02.cdn.omxx.net/live/en/us/unit/game_show_network/index.m3u8
+#EXTINF:-1 tvg-id="TheWeatherChannel.us@SD",The Weather Channel (1080p)
+http://edge02.cdn.omxx.net/live/en/us/unit/cw_hd/index.m3u8
+#EXTINF:-1 tvg-id="NBCSportsBoston.us@SD",NBC Sports Boston (1080p)
+http://edge02.cdn.omxx.net/live/en/us/unit/nbc_sports_boston/index.m3u8
+#EXTINF:-1 tvg-id="NBCSportsCaliforniaPlus.us@HD",NBC Sports California Plus (1080p)
+http://edge02.cdn.omxx.net/live/en/us/unit/nbc_sports_california/index.m3u8
+#EXTINF:-1 tvg-id="WWENetwork.us@SD",WWE Network (1080p)
+http://edge02.cdn.omxx.net/live/en/us/unit/wwe_network/index.m3u8
+#EXTINF:-1 tvg-id="beINSportsUSA.us@SD",beIN Sports USA (1080p)
+http://edge02.cdn.omxx.net/live/en/us/unit/bein_sports/index.m3u8
+#EXTINF:-1 tvg-id="NFLRedZone.us@SD",NFL RedZone
+http://edge02.cdn.omxx.net/live/en/us/unit/nfl_redzone/index.m3u8
+#EXTINF:-1 tvg-id="NHLNetwork.us@SD",NHL Network (1080p)
+http://edge02.cdn.omxx.net/live/en/us/unit/nhl_network/index.m3u8
+#EXTINF:-1 tvg-id="MLBNetwork.us@SD",MLB Network (1080p)
+http://edge02.cdn.omxx.net/live/en/us/unit/mlb_network/index.m3u8
+#EXTINF:-1 tvg-id="GolfChannel.us@SD",Golf Channel (1080p)
+http://edge02.cdn.omxx.net/live/en/us/unit/golf_channel/index.m3u8
+#EXTINF:-1 tvg-id="CBSSportsNetworkUSA.us@SD",CBS Sports Network USA (1080p)
+http://edge02.cdn.omxx.net/live/en/us/unit/cbs_sports_network/index.m3u8
+#EXTINF:-1 tvg-id="TravelChannel.us@East",Travel Channel (1080p)
+http://edge02.cdn.omxx.net/live/en/us/unit/travel_channel/index.m3u8
+#EXTINF:-1 tvg-id="DiscoveryChannel.us@East",Discovery Channel (1080p)
+http://edge02.cdn.omxx.net/live/en/us/unit/discovery_channel/index.m3u8
+#EXTINF:-1 tvg-id="Lifetime.us@East",Lifetime (1080p)
+http://edge02.cdn.omxx.net/live/en/us/unit/lifetime/index.m3u8
+#EXTINF:-1 tvg-id="AE.us@East",A&E (1080p)
+http://edge02.cdn.omxx.net/live/en/us/unit/a_and_e/index.m3u8
+#EXTINF:-1 tvg-id="truTV.us@East",truTV (1080p)
+http://edge02.cdn.omxx.net/live/en/us/unit/tru_tv_hd/index.m3u8
+#EXTINF:-1 tvg-id="USANetwork.us@East",USA Network (1080p)
+http://edge02.cdn.omxx.net/live/en/us/unit/usa_network/index.m3u8
+#EXTINF:-1 tvg-id="Bravo.us@East",Bravo (1080p)
+http://edge02.cdn.omxx.net/live/en/us/unit/bravo/index.m3u8

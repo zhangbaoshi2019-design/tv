@@ -469,3 +469,39 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/zdfneo/live.livx/playlist.m3u8
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/sport1/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="DaVinciAsia.de@Vietnam",Da Vinci Asia Vietnam (1080p)
 https://vmttv.dpdns.org/tv360?id=davinci-hd
+#EXTINF:-1 tvg-id="RadioBremenFernsehen.de@HD",Radio Bremen Fernsehen HD (360p)
+#EXTVLCOPT:http-referrer=rbhlslive.akamaized.net
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+https://rbhlslive.akamaized.net/hls/live/2020435/rbfs/master-360p-1200.m3u8
+#EXTINF:-1 tvg-id="MDRFernsehen.de@Sachsen",MDR Fernsehen (360p)
+#EXTVLCOPT:http-referrer=mdr-live.ard-mcdn.de
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+https://mdr-live.ard-mcdn.de/mdr/live/hls/de/master360p1200.m3u8
+#EXTINF:-1 tvg-id="BRFernsehen.de@Nord",BR Fernsehen (360p)
+#EXTVLCOPT:http-referrer=mcdn.br.de
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+https://mcdn.br.de/br/fs/bfs_nord/hls/de/master360p1200.m3u8
+#EXTINF:-1 tvg-id="TELE5.de@SD",TELE 5 (576p)
+#EXTVLCOPT:http-referrer=https://w1.hopslan.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+https://w1.hopslan.com/TELE50/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="RTLup.de@SD",RTLup (576p)
+#EXTVLCOPT:http-referrer=https://w1.hopslan.com
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+https://w1.hopslan.com/RTLup0/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="DW.de@English",DW English (720p)
+https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/stream02/streamPlaylist.m3u8
+#EXTINF:-1 tvg-id="BRFernsehen.de@Sud",BR Fernsehen Sud (360p)
+#EXTVLCOPT:http-referrer=mcdn.br.de
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+https://mcdn.br.de/br/fs/bfs_sued/hls/de/master360p1200.m3u8
+#EXTINF:-1 tvg-id="WELT.de@SD",WELT (576p)
+#EXTVLCOPT:http-referrer=https://s5.hopslan.com
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+https://s5.hopslan.com/N240/tracks-v1a1/rewind-150.m3u8
+#EXTINF:-1 tvg-id="Voxup.de@SD",Voxup (576p)
+#EXTVLCOPT:http-referrer=https://w1.hopslan.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+https://w1.hopslan.com/VOXup0/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="SAT1Gold.de@HD",SAT.1 Gold HD
+https://s5.hopslan.com/SAT1GOLD0/index.m3u8

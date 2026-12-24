@@ -244,8 +244,6 @@ http://91.235.165.117:8001/play/a06g/index.m3u8
 http://91.235.165.117:8001/play/a07s/index.m3u8
 #EXTINF:-1 tvg-id="UTV.ro@SD",UTV (576p)
 http://85.122.151.4:2323/
-#EXTINF:-1 tvg-id="CineMaraton.ro@SD",CineMaraton (480p)
-https://live.colatvromania.com/cinemaraton/manifest
 #EXTINF:-1 tvg-id="DigiAnimalWorld.ro@SD",Digi Animal World (480p)
 https://live.colatvromania.com/digianimalw/manifest
 #EXTINF:-1 tvg-id="DigiLife.ro@SD",Digi Life (480p)
@@ -256,3 +254,15 @@ https://live.colatvromania.com/digiworld/manifest
 https://live.colatvromania.com/primacomedy/manifest
 #EXTINF:-1 tvg-id="ProCinema.ro@SD",Pro Cinema (480p)
 https://live.colatvromania.com/procinema/manifest
+#EXTINF:-1 tvg-id="MedikaTV.ro@SD",Medika TV
+https://hls02ns.antenaplay.ro/hls/medika-tv-sd/index.m3u8
+#EXTINF:-1 tvg-id="Antena3CNN.ro@SD",Antena 3 CNN (576i)
+http://edge02.cdn.omxx.net/live/ro/ro/unit/antena_3/index.m3u8
+#EXTINF:-1 tvg-id="AntenaStars.ro@SD",Antena Stars (576i)
+http://edge02.cdn.omxx.net/live/ro/ro/unit/antena_stars/index.m3u8
+#EXTINF:-1 tvg-id="DigiSport3.ro@SD",Digi Sport 3 (576i)
+http://edge02.cdn.omxx.net/live/ro/ro/unit/digi_sport_3/index.m3u8
+#EXTINF:-1 tvg-id="DigiSport4.ro@SD",Digi Sport 4 (1080i)
+http://edge02.cdn.omxx.net/live/ro/ro/unit/digi_sport_4/index.m3u8
+#EXTINF:-1 tvg-id="PrimaTV.ro@HD",Prima TV HD (1080i)
+http://edge02.cdn.omxx.net/live/ro/ro/unit/prima_tv/index.m3u8
