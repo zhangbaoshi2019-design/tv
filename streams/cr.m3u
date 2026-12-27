@@ -149,3 +149,5 @@ http://45.163.139.42:8000/play/a03d/index.m3u8
 http://186.33.57.100:8000/play/a179/index.m3u8
 #EXTINF:-1 tvg-id="Enlace.cr@SD",Enlace (720p)
 https://streaming.onnethn.com/ENLACE/playlist.m3u8
+#EXTINF:-1 tvg-id="Canal6.cr@SD",Canal 6
+https://d2h2wh04y3aqtb.cloudfront.net/hls/w0wu3g4t42xb/0_3/index.m3u8
