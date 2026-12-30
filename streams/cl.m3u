@@ -222,3 +222,5 @@ http://186.33.57.100:8000/play/a1h4/index.m3u8
 http://186.33.57.100:8000/play/a1yh/index.m3u8
 #EXTINF:-1 tvg-id="ChileVision.cl@SD",ChileVision (1080p)
 http://186.33.57.100:8000/play/a13e/index.m3u8
+#EXTINF:-1 tvg-id="TVChile.cl@SD",TV Chile
+http://45.130.161.15:8000/play/a00d/index.m3u8

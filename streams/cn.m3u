@@ -1081,3 +1081,9 @@ https://cdnbarinas.tvzamora.com/cctv/index.m3u8
 http://livenew.bingchengxinwen.cn/yspd_sd/sd/live.m3u8
 #EXTINF:-1 tvg-id="HarbinComprehensiveNewsChannel.cn@SD",Harbin Comprehensive News Channel
 http://livenew.bingchengxinwen.cn/xwzh_sd/sd/live.m3u8
+#EXTINF:-1 tvg-id="CHCAction.cn@SD",CHC Action
+http://27.41.251.17:1080/hls/523/index.m3u8
+#EXTINF:-1 tvg-id="CHCHomeTheater.cn@SD",CHC Home Theater
+http://27.41.251.17:1080/hls/525/index.m3u8
+#EXTINF:-1 tvg-id="ChaozhouComprehensiveChannel.cn@SD",Chaozhou Comprehensive Channel
+http://27.41.251.17:1080/hls/503/index.m3u8

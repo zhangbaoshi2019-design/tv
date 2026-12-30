@@ -1600,3 +1600,21 @@ http://edge02.cdn.omxx.net/live/en/us/unit/tru_tv_hd/index.m3u8
 http://edge02.cdn.omxx.net/live/en/us/unit/usa_network/index.m3u8
 #EXTINF:-1 tvg-id="Bravo.us@East",Bravo (1080p)
 http://edge02.cdn.omxx.net/live/en/us/unit/bravo/index.m3u8
+#EXTINF:-1 tvg-id="UniversalReality.us@SD",Universal Reality (1080p)
+http://45.130.161.15:8000/play/a03h/index.m3u8
+#EXTINF:-1 tvg-id="UniversalPremiere.us@East",Universal Premiere (1080i)
+http://45.130.161.15:8000/play/a03f/index.m3u8
+#EXTINF:-1 tvg-id="UniversalCinema.us@SD",Universal Cinema
+http://45.130.161.15:8000/play/a038/index.m3u8
+#EXTINF:-1 tvg-id="EnlaceTBN.us@SD",Enlace TBN
+http://45.130.161.15:8000/play/a02c/index.m3u8
+#EXTINF:-1 tvg-id="ESNETV.us@SD",ESNE TV
+http://45.130.161.15:8000/play/a01n/index.m3u8
+#EXTINF:-1 tvg-id="StarChannelLatinAmerica.us@CentralAmerica",Star Channel Latin America Central America
+http://45.130.161.15:8000/play/a044/index.m3u8
+#EXTINF:-1 tvg-id="DiscoveryTheaterLatinAmerica.us@SD",Discovery Theater Latin America
+http://45.130.161.15:8000/play/a03b/index.m3u8
+#EXTINF:-1 tvg-id="CinePremium.us@SD",Cine Premium (1080p)
+http://45.130.161.15:8000/play/a031/index.m3u8
+#EXTINF:-1 tvg-id="AdultSwimLatinAmerica.us@Panregional",Adult Swim Latin America (1080p)
+http://45.130.161.15:8000/play/a01u/index.m3u8
